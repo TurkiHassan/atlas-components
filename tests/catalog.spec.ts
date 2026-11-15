@@ -123,6 +123,17 @@ test('responsive layouts and both directions have no page overflow', async ({ pa
 });
 
 for (const direction of ['rtl', 'ltr']) {
+  test(`calendar arrow keys follow ${direction} direction`, async ({ page }) => {
+    await page.goto('/');
+    if (direction === 'ltr') await page.getByRole('button', { name: 'تبديل اتجاه الواجهة' }).click();
+    await page.getByRole('button', { name: 'التاريخ والوقت' }).click();
+    const calendar = page.locator('[data-example="date-picker"]');
+    const day = calendar.locator('button').filter({ hasText: /^15$/ });
+    await day.focus();
+    await page.keyboard.press('ArrowRight');
+    await expect(calendar.locator('button').filter({ hasText: direction === 'rtl' ? /^14$/ : /^16$/ })).toBeFocused();
+  });
+
   test(`tree keyboard expansion follows ${direction} direction`, async ({ page }) => {
     await page.goto('/');
     if (direction === 'ltr') await page.getByRole('button', { name: 'تبديل اتجاه الواجهة' }).click();
