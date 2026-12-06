@@ -58,6 +58,13 @@ test('form validation, selection, notifications and Arabic date integration', as
   await page.getByRole('button', { name: 'التاريخ والوقت' }).click();
   await page.getByLabel('تاريخ البدء', { exact: true }).click();
   await expect(page.getByRole('button', { name: 'الشهر التالي' }).first()).toBeVisible();
+  const dropdown = page.locator('.mantine-Popover-dropdown:visible').last();
+  const labelledBy = await dropdown.getAttribute('aria-labelledby');
+  if (labelledBy) {
+    for (const id of labelledBy.split(/\s+/)) {
+      expect(await page.evaluate((value) => document.getElementById(value) !== null, id)).toBe(true);
+    }
+  }
 });
 
 test('data table pagination and sort integrate with upstream components', async ({ page }) => {
