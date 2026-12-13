@@ -25,18 +25,18 @@ Atlas is an integration of upstream packages. Component implementations remain o
 | [@jridgewell/resolve-uri](https://www.npmjs.com/package/@jridgewell/resolve-uri/v/3.1.2) | 3.1.2 | MIT | tooling | [jridgewell__resolve-uri-3.1.2-LICENSE.txt](licenses/jridgewell__resolve-uri-3.1.2-LICENSE.txt) |
 | [@jridgewell/sourcemap-codec](https://www.npmjs.com/package/@jridgewell/sourcemap-codec/v/1.6.0) | 1.6.0 | MIT | tooling | [jridgewell__sourcemap-codec-1.6.0-LICENSE.txt](licenses/jridgewell__sourcemap-codec-1.6.0-LICENSE.txt) |
 | [@jridgewell/trace-mapping](https://www.npmjs.com/package/@jridgewell/trace-mapping/v/0.3.31) | 0.3.31 | MIT | tooling | [jridgewell__trace-mapping-0.3.31-LICENSE.txt](licenses/jridgewell__trace-mapping-0.3.31-LICENSE.txt) |
-| [@mantine/carousel](https://www.npmjs.com/package/@mantine/carousel/v/9.8.3) | 9.8.3 | MIT | library direct | [mantine__carousel-9.8.3-LICENSE.txt](licenses/mantine__carousel-9.8.3-LICENSE.txt) |
-| [@mantine/charts](https://www.npmjs.com/package/@mantine/charts/v/9.8.3) | 9.8.3 | MIT | library direct | [mantine__charts-9.8.3-LICENSE.txt](licenses/mantine__charts-9.8.3-LICENSE.txt) |
-| [@mantine/core](https://www.npmjs.com/package/@mantine/core/v/9.8.3) | 9.8.3 | MIT | library direct | [mantine__core-9.8.3-LICENSE.txt](licenses/mantine__core-9.8.3-LICENSE.txt) |
-| [@mantine/dates](https://www.npmjs.com/package/@mantine/dates/v/9.8.3) | 9.8.3 | MIT | library direct | [mantine__dates-9.8.3-LICENSE.txt](licenses/mantine__dates-9.8.3-LICENSE.txt) |
-| [@mantine/dropzone](https://www.npmjs.com/package/@mantine/dropzone/v/9.8.3) | 9.8.3 | MIT | library direct | [mantine__dropzone-9.8.3-LICENSE.txt](licenses/mantine__dropzone-9.8.3-LICENSE.txt) |
-| [@mantine/form](https://www.npmjs.com/package/@mantine/form/v/9.8.3) | 9.8.3 | MIT | library direct | [mantine__form-9.8.3-LICENSE.txt](licenses/mantine__form-9.8.3-LICENSE.txt) |
-| [@mantine/hooks](https://www.npmjs.com/package/@mantine/hooks/v/9.8.3) | 9.8.3 | MIT | library direct | [mantine__hooks-9.8.3-LICENSE.txt](licenses/mantine__hooks-9.8.3-LICENSE.txt) |
-| [@mantine/modals](https://www.npmjs.com/package/@mantine/modals/v/9.8.3) | 9.8.3 | MIT | library direct | [mantine__modals-9.8.3-LICENSE.txt](licenses/mantine__modals-9.8.3-LICENSE.txt) |
-| [@mantine/notifications](https://www.npmjs.com/package/@mantine/notifications/v/9.8.3) | 9.8.3 | MIT | library direct | [mantine__notifications-9.8.3-LICENSE.txt](licenses/mantine__notifications-9.8.3-LICENSE.txt) |
-| [@mantine/spotlight](https://www.npmjs.com/package/@mantine/spotlight/v/9.8.3) | 9.8.3 | MIT | library direct | [mantine__spotlight-9.8.3-LICENSE.txt](licenses/mantine__spotlight-9.8.3-LICENSE.txt) |
-| [@mantine/store](https://www.npmjs.com/package/@mantine/store/v/9.8.3) | 9.8.3 | MIT | catalog / transitive | [mantine__store-9.8.3-LICENSE.txt](licenses/mantine__store-9.8.3-LICENSE.txt) |
-| [@mantine/tiptap](https://www.npmjs.com/package/@mantine/tiptap/v/9.8.3) | 9.8.3 | MIT | library direct | [mantine__tiptap-9.8.3-LICENSE.txt](licenses/mantine__tiptap-9.8.3-LICENSE.txt) |
+| [@mantine/carousel](https://www.npmjs.com/package/@mantine/carousel/v/9.9.1) | 9.9.1 | MIT | library direct | [mantine__carousel-9.9.1-LICENSE.txt](licenses/mantine__carousel-9.9.1-LICENSE.txt) |
+| [@mantine/charts](https://www.npmjs.com/package/@mantine/charts/v/9.9.1) | 9.9.1 | MIT | library direct | [mantine__charts-9.9.1-LICENSE.txt](licenses/mantine__charts-9.9.1-LICENSE.txt) |
+| [@mantine/core](https://www.npmjs.com/package/@mantine/core/v/9.9.1) | 9.9.1 | MIT | library direct | [mantine__core-9.9.1-LICENSE.txt](licenses/mantine__core-9.9.1-LICENSE.txt) |
+| [@mantine/dates](https://www.npmjs.com/package/@mantine/dates/v/9.9.1) | 9.9.1 | MIT | library direct | [mantine__dates-9.9.1-LICENSE.txt](licenses/mantine__dates-9.9.1-LICENSE.txt) |
+| [@mantine/dropzone](https://www.npmjs.com/package/@mantine/dropzone/v/9.9.1) | 9.9.1 | MIT | library direct | [mantine__dropzone-9.9.1-LICENSE.txt](licenses/mantine__dropzone-9.9.1-LICENSE.txt) |
+| [@mantine/form](https://www.npmjs.com/package/@mantine/form/v/9.9.1) | 9.9.1 | MIT | library direct | [mantine__form-9.9.1-LICENSE.txt](licenses/mantine__form-9.9.1-LICENSE.txt) |
+| [@mantine/hooks](https://www.npmjs.com/package/@mantine/hooks/v/9.9.1) | 9.9.1 | MIT | library direct | [mantine__hooks-9.9.1-LICENSE.txt](licenses/mantine__hooks-9.9.1-LICENSE.txt) |
+| [@mantine/modals](https://www.npmjs.com/package/@mantine/modals/v/9.9.1) | 9.9.1 | MIT | library direct | [mantine__modals-9.9.1-LICENSE.txt](licenses/mantine__modals-9.9.1-LICENSE.txt) |
+| [@mantine/notifications](https://www.npmjs.com/package/@mantine/notifications/v/9.9.1) | 9.9.1 | MIT | library direct | [mantine__notifications-9.9.1-LICENSE.txt](licenses/mantine__notifications-9.9.1-LICENSE.txt) |
+| [@mantine/spotlight](https://www.npmjs.com/package/@mantine/spotlight/v/9.9.1) | 9.9.1 | MIT | library direct | [mantine__spotlight-9.9.1-LICENSE.txt](licenses/mantine__spotlight-9.9.1-LICENSE.txt) |
+| [@mantine/store](https://www.npmjs.com/package/@mantine/store/v/9.9.1) | 9.9.1 | MIT | catalog / transitive | [mantine__store-9.9.1-LICENSE.txt](licenses/mantine__store-9.9.1-LICENSE.txt) |
+| [@mantine/tiptap](https://www.npmjs.com/package/@mantine/tiptap/v/9.9.1) | 9.9.1 | MIT | library direct | [mantine__tiptap-9.9.1-LICENSE.txt](licenses/mantine__tiptap-9.9.1-LICENSE.txt) |
 | [@number-flow/react](https://www.npmjs.com/package/@number-flow/react/v/0.6.2) | 0.6.2 | MIT | library direct | [number-flow__react-0.6.2-LICENSE.md.txt](licenses/number-flow__react-0.6.2-LICENSE.md.txt) |
 | [@oxc-project/types](https://www.npmjs.com/package/@oxc-project/types/v/0.155.0) | 0.155.0 | MIT | tooling | [oxc-project__types-0.155.0-LICENSE.txt](licenses/oxc-project__types-0.155.0-LICENSE.txt) |
 | [@playwright/test](https://www.npmjs.com/package/@playwright/test/v/1.64.1) | 1.64.1 | Apache-2.0 | tooling | [playwright__test-1.64.1-LICENSE.txt](licenses/playwright__test-1.64.1-LICENSE.txt), [playwright__test-1.64.1-NOTICE.txt](licenses/playwright__test-1.64.1-NOTICE.txt) |
@@ -145,13 +145,13 @@ Atlas is an integration of upstream packages. Component implementations remain o
 | [embla-carousel-react](https://www.npmjs.com/package/embla-carousel-react/v/8.6.0) | 8.6.0 | MIT | library direct | [embla-carousel-react-8.6.0-LICENSE.txt](licenses/embla-carousel-react-8.6.0-LICENSE.txt) |
 | [embla-carousel-reactive-utils](https://www.npmjs.com/package/embla-carousel-reactive-utils/v/8.6.0) | 8.6.0 | MIT | catalog / transitive | [embla-carousel-reactive-utils-8.6.0-LICENSE.txt](licenses/embla-carousel-reactive-utils-8.6.0-LICENSE.txt) |
 | [enhanced-resolve](https://www.npmjs.com/package/enhanced-resolve/v/5.26.0) | 5.26.0 | MIT | tooling | [enhanced-resolve-5.26.0-LICENSE.txt](licenses/enhanced-resolve-5.26.0-LICENSE.txt) |
-| [es-toolkit](https://www.npmjs.com/package/es-toolkit/v/1.52.0) | 1.52.0 | MIT | catalog / transitive | [es-toolkit-1.52.0-LICENSE.txt](licenses/es-toolkit-1.52.0-LICENSE.txt), [es-toolkit-1.52.0-NOTICE.txt](licenses/es-toolkit-1.52.0-NOTICE.txt) |
+| [es-toolkit](https://www.npmjs.com/package/es-toolkit/v/1.54.0) | 1.54.0 | MIT | catalog / transitive | [es-toolkit-1.54.0-LICENSE.txt](licenses/es-toolkit-1.54.0-LICENSE.txt), [es-toolkit-1.54.0-NOTICE.txt](licenses/es-toolkit-1.54.0-NOTICE.txt) |
 | [esm-env](https://www.npmjs.com/package/esm-env/v/1.2.2) | 1.2.2 | MIT | catalog / transitive | [esm-env-1.2.2-LICENSE.txt](licenses/esm-env-1.2.2-LICENSE.txt) |
 | [eventemitter3](https://www.npmjs.com/package/eventemitter3/v/5.0.4) | 5.0.4 | MIT | catalog / transitive | [eventemitter3-5.0.4-LICENSE.txt](licenses/eventemitter3-5.0.4-LICENSE.txt) |
 | [fast-deep-equal](https://www.npmjs.com/package/fast-deep-equal/v/3.1.3) | 3.1.3 | MIT | catalog / transitive | [fast-deep-equal-3.1.3-LICENSE.txt](licenses/fast-deep-equal-3.1.3-LICENSE.txt) |
 | [fast-equals](https://www.npmjs.com/package/fast-equals/v/5.4.5) | 5.4.5 | MIT | catalog / transitive | [fast-equals-5.4.5-LICENSE.txt](licenses/fast-equals-5.4.5-LICENSE.txt) |
 | [fdir](https://www.npmjs.com/package/fdir/v/6.5.0) | 6.5.0 | MIT | tooling | [fdir-6.5.0-LICENSE.txt](licenses/fdir-6.5.0-LICENSE.txt) |
-| [file-selector](https://www.npmjs.com/package/file-selector/v/5.0.1) | 5.0.1 | MIT | catalog / transitive | [file-selector-5.0.1-LICENSE.txt](licenses/file-selector-5.0.1-LICENSE.txt) |
+| [file-selector](https://www.npmjs.com/package/file-selector/v/5.0.3) | 5.0.3 | MIT | catalog / transitive | [file-selector-5.0.3-LICENSE.txt](licenses/file-selector-5.0.3-LICENSE.txt) |
 | [framer-motion](https://www.npmjs.com/package/framer-motion/v/14.6.0) | 14.6.0 | MIT | catalog / transitive | [framer-motion-14.6.0-LICENSE.md.txt](licenses/framer-motion-14.6.0-LICENSE.md.txt) |
 | [get-nonce](https://www.npmjs.com/package/get-nonce/v/1.0.1) | 1.0.1 | MIT | catalog / transitive | [get-nonce-1.0.1-LICENSE.txt](licenses/get-nonce-1.0.1-LICENSE.txt) |
 | [graceful-fs](https://www.npmjs.com/package/graceful-fs/v/4.2.11) | 4.2.11 | ISC | tooling | [graceful-fs-4.2.11-LICENSE.txt](licenses/graceful-fs-4.2.11-LICENSE.txt) |
@@ -202,7 +202,7 @@ Atlas is an integration of upstream packages. Component implementations remain o
 | [react-aria](https://www.npmjs.com/package/react-aria/v/3.53.1) | 3.53.1 | Apache-2.0 | catalog / transitive | [react-aria-3.53.1-LICENSE.txt](licenses/react-aria-3.53.1-LICENSE.txt) |
 | [react-aria-components](https://www.npmjs.com/package/react-aria-components/v/1.22.1) | 1.22.1 | Apache-2.0 | catalog / transitive | [react-aria-components-1.22.1-LICENSE.txt](licenses/react-aria-components-1.22.1-LICENSE.txt) |
 | [react-dom](https://www.npmjs.com/package/react-dom/v/19.3.1) | 19.3.1 | MIT | catalog / transitive | [react-dom-19.3.1-LICENSE.txt](licenses/react-dom-19.3.1-LICENSE.txt) |
-| [react-dropzone](https://www.npmjs.com/package/react-dropzone/v/20.1.4) | 20.1.4 | MIT | catalog / transitive | [react-dropzone-20.1.4-LICENSE.txt](licenses/react-dropzone-20.1.4-LICENSE.txt) |
+| [react-dropzone](https://www.npmjs.com/package/react-dropzone/v/20.2.1) | 20.2.1 | MIT | catalog / transitive | [react-dropzone-20.2.1-LICENSE.txt](licenses/react-dropzone-20.2.1-LICENSE.txt) |
 | [react-is](https://www.npmjs.com/package/react-is/v/16.13.1) | 16.13.1 | MIT | catalog / transitive | [react-is-16.13.1-LICENSE.txt](licenses/react-is-16.13.1-LICENSE.txt) |
 | [react-number-format](https://www.npmjs.com/package/react-number-format/v/5.4.5) | 5.4.5 | MIT | catalog / transitive | [react-number-format-5.4.5-LICENSE.txt](licenses/react-number-format-5.4.5-LICENSE.txt) |
 | [react-redux](https://www.npmjs.com/package/react-redux/v/9.3.0) | 9.3.0 | MIT | catalog / transitive | [react-redux-9.3.0-LICENSE.md.txt](licenses/react-redux-9.3.0-LICENSE.md.txt) |

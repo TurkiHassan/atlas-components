@@ -388,7 +388,7 @@
     },
     {
       "name": "@mantine/carousel",
-      "version": "9.8.3",
+      "version": "9.9.1",
       "license": "MIT",
       "repository": {
         "url": "https://github.com/mantinedev/mantine.git",
@@ -396,18 +396,18 @@
         "directory": "packages/@mantine/carousel"
       },
       "homepage": "https://mantine.dev/x/carousel/",
-      "npm": "https://www.npmjs.com/package/@mantine/carousel/v/9.8.3",
-      "resolved": "https://registry.npmjs.org/@mantine/carousel/-/carousel-9.8.3.tgz",
-      "integrity": "sha512-crKLZPOx+mBDFbghNu46vxdnILA1vKZPJ0M85+o3z0Lq3XkiUgcjL4z89V0u5SomTIw5KSmFRuzPHc4pO6n/bw==",
+      "npm": "https://www.npmjs.com/package/@mantine/carousel/v/9.9.1",
+      "resolved": "https://registry.npmjs.org/@mantine/carousel/-/carousel-9.9.1.tgz",
+      "integrity": "sha512-mggabDfmek9pzn4o7ZbHpfgDTcmKgDd1kW1d75MnlyDw1uCebA8DpGOVA4AyoCNvWKvkseJOqFImo9zI4H7nhw==",
       "developmentOnly": false,
       "directLibraryDependency": true,
       "licenseFiles": [
-        "licenses/mantine__carousel-9.8.3-LICENSE.txt"
+        "licenses/mantine__carousel-9.9.1-LICENSE.txt"
       ]
     },
     {
       "name": "@mantine/charts",
-      "version": "9.8.3",
+      "version": "9.9.1",
       "license": "MIT",
       "repository": {
         "url": "https://github.com/mantinedev/mantine.git",
@@ -415,18 +415,18 @@
         "directory": "packages/@mantine/charts"
       },
       "homepage": "https://mantine.dev/",
-      "npm": "https://www.npmjs.com/package/@mantine/charts/v/9.8.3",
-      "resolved": "https://registry.npmjs.org/@mantine/charts/-/charts-9.8.3.tgz",
-      "integrity": "sha512-t9xhrZyi6UWzNTLVmJPVrhj6B+ZTzO1ZgoOtoT/D+AKcxfOBfI/XEUXZ48XRA1q9LkNKwUpE1OLeaw939VvKsA==",
+      "npm": "https://www.npmjs.com/package/@mantine/charts/v/9.9.1",
+      "resolved": "https://registry.npmjs.org/@mantine/charts/-/charts-9.9.1.tgz",
+      "integrity": "sha512-zDDBs2XYVeTkTJOmQVLujA2B6MNQ4R8EX087YUT6v6HIH5+M+rooUO65zoqVzBeThA8Z+nopqSJTIlHO7UcfuA==",
       "developmentOnly": false,
       "directLibraryDependency": true,
       "licenseFiles": [
-        "licenses/mantine__charts-9.8.3-LICENSE.txt"
+        "licenses/mantine__charts-9.9.1-LICENSE.txt"
       ]
     },
     {
       "name": "@mantine/core",
-      "version": "9.8.3",
+      "version": "9.9.1",
       "license": "MIT",
       "repository": {
         "url": "https://github.com/mantinedev/mantine.git",
@@ -434,18 +434,18 @@
         "directory": "packages/@mantine/core"
       },
       "homepage": "https://mantine.dev/",
-      "npm": "https://www.npmjs.com/package/@mantine/core/v/9.8.3",
-      "resolved": "https://registry.npmjs.org/@mantine/core/-/core-9.8.3.tgz",
-      "integrity": "sha512-Ec+PLOh7tk+CRAAgCpgy8Ut31keF4+IIVsZxd4DeP7xJ7PYmI7l+Ct757RkuM+lcmigT3Q0QHSc1Wwsfqz7rxA==",
+      "npm": "https://www.npmjs.com/package/@mantine/core/v/9.9.1",
+      "resolved": "https://registry.npmjs.org/@mantine/core/-/core-9.9.1.tgz",
+      "integrity": "sha512-lYIznzrcdky/bdUKU4ThX7ixaMioqwNIVkSr11SAQZF6OSbHJO2N3IFttT4b+7RI4tAFAKF4AAQFt9rnvl35bw==",
       "developmentOnly": false,
       "directLibraryDependency": true,
       "licenseFiles": [
-        "licenses/mantine__core-9.8.3-LICENSE.txt"
+        "licenses/mantine__core-9.9.1-LICENSE.txt"
       ]
     },
     {
       "name": "@mantine/dates",
-      "version": "9.8.3",
+      "version": "9.9.1",
       "license": "MIT",
       "repository": {
         "url": "https://github.com/mantinedev/mantine.git",
@@ -453,18 +453,18 @@
         "directory": "packages/@mantine/dates"
       },
       "homepage": "https://mantine.dev/dates/getting-started/",
-      "npm": "https://www.npmjs.com/package/@mantine/dates/v/9.8.3",
-      "resolved": "https://registry.npmjs.org/@mantine/dates/-/dates-9.8.3.tgz",
-      "integrity": "sha512-i7xi8mhanAGnb0PZp0Ax2n9ce7f/EpiaOB+LBjA9+khjDTO9uRaPKwMMnlTnC4u80PdAC54O3CqvrwtOopg+Ow==",
+      "npm": "https://www.npmjs.com/package/@mantine/dates/v/9.9.1",
+      "resolved": "https://registry.npmjs.org/@mantine/dates/-/dates-9.9.1.tgz",
+      "integrity": "sha512-mMBpIS+8xA8A2EycAR/JBpvCnOC25Lm91nd28oHTm//x9nFh0d09o08Qg3+do9W2n/Rk/CtRqTyum7RDXFZeTQ==",
       "developmentOnly": false,
       "directLibraryDependency": true,
       "licenseFiles": [
-        "licenses/mantine__dates-9.8.3-LICENSE.txt"
+        "licenses/mantine__dates-9.9.1-LICENSE.txt"
       ]
     },
     {
       "name": "@mantine/dropzone",
-      "version": "9.8.3",
+      "version": "9.9.1",
       "license": "MIT",
       "repository": {
         "url": "https://github.com/mantinedev/mantine.git",
@@ -472,18 +472,18 @@
         "directory": "packages/@mantine/dropzone"
       },
       "homepage": "https://mantine.dev/x/dropzone/",
-      "npm": "https://www.npmjs.com/package/@mantine/dropzone/v/9.8.3",
-      "resolved": "https://registry.npmjs.org/@mantine/dropzone/-/dropzone-9.8.3.tgz",
-      "integrity": "sha512-UcCwY9s5WCnLiWC20n6CXPbhNAotN9zZ+Afyi0BzZyjM8hhbhUUBcOHLXIkxDsoCz+hYA4qFf3r52QkT/wrmXw==",
+      "npm": "https://www.npmjs.com/package/@mantine/dropzone/v/9.9.1",
+      "resolved": "https://registry.npmjs.org/@mantine/dropzone/-/dropzone-9.9.1.tgz",
+      "integrity": "sha512-Igb4s/hdqyG9QtOlaJPgYj9W7XG0Mr83yIaJiQ4ZIYjPlOCIh2Zr22E05qNQZBqyt/61i2a3vJOlHV8VSwpXbA==",
       "developmentOnly": false,
       "directLibraryDependency": true,
       "licenseFiles": [
-        "licenses/mantine__dropzone-9.8.3-LICENSE.txt"
+        "licenses/mantine__dropzone-9.9.1-LICENSE.txt"
       ]
     },
     {
       "name": "@mantine/form",
-      "version": "9.8.3",
+      "version": "9.9.1",
       "license": "MIT",
       "repository": {
         "url": "https://github.com/mantinedev/mantine.git",
@@ -491,18 +491,18 @@
         "directory": "packages/@mantine/form"
       },
       "homepage": "https://mantine.dev",
-      "npm": "https://www.npmjs.com/package/@mantine/form/v/9.8.3",
-      "resolved": "https://registry.npmjs.org/@mantine/form/-/form-9.8.3.tgz",
-      "integrity": "sha512-p6T0dKNiD82X2U3rllxYTC6SbRbsLyazWr2xgzVoTSLkKnYL07U+EiPulyK6r+SrkgWZ2WB9j/wBF9DCP3BrQQ==",
+      "npm": "https://www.npmjs.com/package/@mantine/form/v/9.9.1",
+      "resolved": "https://registry.npmjs.org/@mantine/form/-/form-9.9.1.tgz",
+      "integrity": "sha512-9vkUKdKi4cKkhuJJSc2C1/O88APE8AbtTiPsQsNoqtYktRjz2h1EewoZbXlnpaZygcu1RCFsRExTsi0WvAjj+w==",
       "developmentOnly": false,
       "directLibraryDependency": true,
       "licenseFiles": [
-        "licenses/mantine__form-9.8.3-LICENSE.txt"
+        "licenses/mantine__form-9.9.1-LICENSE.txt"
       ]
     },
     {
       "name": "@mantine/hooks",
-      "version": "9.8.3",
+      "version": "9.9.1",
       "license": "MIT",
       "repository": {
         "url": "https://github.com/mantinedev/mantine.git",
@@ -510,18 +510,18 @@
         "directory": "packages/@mantine/hooks"
       },
       "homepage": "https://mantine.dev",
-      "npm": "https://www.npmjs.com/package/@mantine/hooks/v/9.8.3",
-      "resolved": "https://registry.npmjs.org/@mantine/hooks/-/hooks-9.8.3.tgz",
-      "integrity": "sha512-TZR/muFZvFXBp7H0DKUfYTKitDuiCHdkafuOdO5foor9na6y80ENl426Ow2Dy/sMVwAmCUVWUmcr3gVBaLpUjQ==",
+      "npm": "https://www.npmjs.com/package/@mantine/hooks/v/9.9.1",
+      "resolved": "https://registry.npmjs.org/@mantine/hooks/-/hooks-9.9.1.tgz",
+      "integrity": "sha512-kugNec0Gd0Q5o0sRAQjPRHX+ItbYf42KkjaWS4b8WzQB9BCznpWaZvBjenOF6eTgwjnId0rjiI8GmSVE04yMMw==",
       "developmentOnly": false,
       "directLibraryDependency": true,
       "licenseFiles": [
-        "licenses/mantine__hooks-9.8.3-LICENSE.txt"
+        "licenses/mantine__hooks-9.9.1-LICENSE.txt"
       ]
     },
     {
       "name": "@mantine/modals",
-      "version": "9.8.3",
+      "version": "9.9.1",
       "license": "MIT",
       "repository": {
         "url": "https://github.com/mantinedev/mantine.git",
@@ -529,18 +529,18 @@
         "directory": "packages/@mantine/modals"
       },
       "homepage": "https://mantine.dev/x/modals/",
-      "npm": "https://www.npmjs.com/package/@mantine/modals/v/9.8.3",
-      "resolved": "https://registry.npmjs.org/@mantine/modals/-/modals-9.8.3.tgz",
-      "integrity": "sha512-gSNFlkxIgRGtfkXi+cwDMY2LGhphX/zBiajB/obWUY/aNJhraftWoura/x+CkP6tYFUnTKEkqwP5oGJNZe7zyg==",
+      "npm": "https://www.npmjs.com/package/@mantine/modals/v/9.9.1",
+      "resolved": "https://registry.npmjs.org/@mantine/modals/-/modals-9.9.1.tgz",
+      "integrity": "sha512-xVg4WfHpLfCBveyDCiisXv7d3HFTOJ5TCIR7GAkE13dQbsC6dFQ5ezm1Knqyv/JpFZJyxUdXrZ/nF/n/E+Adqw==",
       "developmentOnly": false,
       "directLibraryDependency": true,
       "licenseFiles": [
-        "licenses/mantine__modals-9.8.3-LICENSE.txt"
+        "licenses/mantine__modals-9.9.1-LICENSE.txt"
       ]
     },
     {
       "name": "@mantine/notifications",
-      "version": "9.8.3",
+      "version": "9.9.1",
       "license": "MIT",
       "repository": {
         "url": "https://github.com/mantinedev/mantine.git",
@@ -548,18 +548,18 @@
         "directory": "packages/@mantine/notifications"
       },
       "homepage": "https://mantine.dev",
-      "npm": "https://www.npmjs.com/package/@mantine/notifications/v/9.8.3",
-      "resolved": "https://registry.npmjs.org/@mantine/notifications/-/notifications-9.8.3.tgz",
-      "integrity": "sha512-cabK6mieshOUke7d0PVLyRuMwaTRe3flGs9RtKxjK0uy/umZPHLUcmx/9eMOKz0B4QBJLMWlQGevNsi7vt74zg==",
+      "npm": "https://www.npmjs.com/package/@mantine/notifications/v/9.9.1",
+      "resolved": "https://registry.npmjs.org/@mantine/notifications/-/notifications-9.9.1.tgz",
+      "integrity": "sha512-nEzq7fzAeqhiwQ38bfZe2jt83FKeUoshbhX/3e3ic5lzrmunmkDyGB64lPe1I5Gll2Qy7Vw1bSsz9ncPeMzCCQ==",
       "developmentOnly": false,
       "directLibraryDependency": true,
       "licenseFiles": [
-        "licenses/mantine__notifications-9.8.3-LICENSE.txt"
+        "licenses/mantine__notifications-9.9.1-LICENSE.txt"
       ]
     },
     {
       "name": "@mantine/spotlight",
-      "version": "9.8.3",
+      "version": "9.9.1",
       "license": "MIT",
       "repository": {
         "url": "https://github.com/mantinedev/mantine.git",
@@ -567,18 +567,18 @@
         "directory": "packages/@mantine/spotlight"
       },
       "homepage": "https://mantine.dev",
-      "npm": "https://www.npmjs.com/package/@mantine/spotlight/v/9.8.3",
-      "resolved": "https://registry.npmjs.org/@mantine/spotlight/-/spotlight-9.8.3.tgz",
-      "integrity": "sha512-q7iDncg1yC4aFMlrRe3HpbzNaA/KXiBhjYE49mqLpUBWhv7nE6nupcy8+EJXTmAo7AtJxCKTkipkf/xpwBrLIw==",
+      "npm": "https://www.npmjs.com/package/@mantine/spotlight/v/9.9.1",
+      "resolved": "https://registry.npmjs.org/@mantine/spotlight/-/spotlight-9.9.1.tgz",
+      "integrity": "sha512-0P3eqk0v3CxnhsCkrapeBiD4z/bG+YgFpzsv5910N2xvz5JtWNB4yKVhgKuU/0XXM80oaR/+Hc5vcvtu1oyAcA==",
       "developmentOnly": false,
       "directLibraryDependency": true,
       "licenseFiles": [
-        "licenses/mantine__spotlight-9.8.3-LICENSE.txt"
+        "licenses/mantine__spotlight-9.9.1-LICENSE.txt"
       ]
     },
     {
       "name": "@mantine/store",
-      "version": "9.8.3",
+      "version": "9.9.1",
       "license": "MIT",
       "repository": {
         "url": "https://github.com/mantinedev/mantine.git",
@@ -586,18 +586,18 @@
         "directory": "packages/@mantine/store"
       },
       "homepage": "https://mantine.dev",
-      "npm": "https://www.npmjs.com/package/@mantine/store/v/9.8.3",
-      "resolved": "https://registry.npmjs.org/@mantine/store/-/store-9.8.3.tgz",
-      "integrity": "sha512-taADlYjOQ2B+dEWB2HxJMomAn+SIDJJN+w/D5evWhz3KynYw9Xi5ehzj1BUcLuiLjNYR1PxITiKxR7NUMfP5Gw==",
+      "npm": "https://www.npmjs.com/package/@mantine/store/v/9.9.1",
+      "resolved": "https://registry.npmjs.org/@mantine/store/-/store-9.9.1.tgz",
+      "integrity": "sha512-noGmLp+t7TGoYGsOBYgdmpf319OnQSZoAmTVGIn2cFZICQwlmBujO7J3xsuKa6k+9nsI0tiFQwF/YecqF4ISow==",
       "developmentOnly": false,
       "directLibraryDependency": false,
       "licenseFiles": [
-        "licenses/mantine__store-9.8.3-LICENSE.txt"
+        "licenses/mantine__store-9.9.1-LICENSE.txt"
       ]
     },
     {
       "name": "@mantine/tiptap",
-      "version": "9.8.3",
+      "version": "9.9.1",
       "license": "MIT",
       "repository": {
         "url": "https://github.com/mantinedev/mantine.git",
@@ -605,13 +605,13 @@
         "directory": "packages/@mantine/tiptap"
       },
       "homepage": "https://mantine.dev/x/tiptap",
-      "npm": "https://www.npmjs.com/package/@mantine/tiptap/v/9.8.3",
-      "resolved": "https://registry.npmjs.org/@mantine/tiptap/-/tiptap-9.8.3.tgz",
-      "integrity": "sha512-eSxV9RKDTAxmcRRzVwaMdeWBglUYT1FP5WPF+b97fXk536SOrM0UvcVuQTwirYBuqJaGmQR8gAA6u4UuxSDrBw==",
+      "npm": "https://www.npmjs.com/package/@mantine/tiptap/v/9.9.1",
+      "resolved": "https://registry.npmjs.org/@mantine/tiptap/-/tiptap-9.9.1.tgz",
+      "integrity": "sha512-Ue8hdgvhfnuD7K1Gcs4RU0eZLRcBFLpxhPmUIQtx+/FjucLUYJ8YFe/YQehVB+Y+tjTmpzNuxsMjEcmKxSRStQ==",
       "developmentOnly": false,
       "directLibraryDependency": true,
       "licenseFiles": [
-        "licenses/mantine__tiptap-9.8.3-LICENSE.txt"
+        "licenses/mantine__tiptap-9.9.1-LICENSE.txt"
       ]
     },
     {
@@ -2610,21 +2610,21 @@
     },
     {
       "name": "es-toolkit",
-      "version": "1.52.0",
+      "version": "1.54.0",
       "license": "MIT",
       "repository": {
         "type": "git",
         "url": "https://github.com/toss/es-toolkit.git"
       },
       "homepage": "https://es-toolkit.dev",
-      "npm": "https://www.npmjs.com/package/es-toolkit/v/1.52.0",
-      "resolved": "https://registry.npmjs.org/es-toolkit/-/es-toolkit-1.52.0.tgz",
-      "integrity": "sha512-XTNEJQh1tY1ZJVcf6ayP/2n4ZPyaHlW2FWs7xvw5ddPuhUVjLD3olQVQS7kf58JbAB48iL0uL/jerTrjtV3lDA==",
+      "npm": "https://www.npmjs.com/package/es-toolkit/v/1.54.0",
+      "resolved": "https://registry.npmjs.org/es-toolkit/-/es-toolkit-1.54.0.tgz",
+      "integrity": "sha512-FJGi3boRWj37yPXkjLxSJnz0NZoDrBZbmWFz1EBu4bi57oeiOubUrucPwm4TEF4z5G4RIfD28utqMrXa/evTNQ==",
       "developmentOnly": false,
       "directLibraryDependency": false,
       "licenseFiles": [
-        "licenses/es-toolkit-1.52.0-LICENSE.txt",
-        "licenses/es-toolkit-1.52.0-NOTICE.txt"
+        "licenses/es-toolkit-1.54.0-LICENSE.txt",
+        "licenses/es-toolkit-1.54.0-NOTICE.txt"
       ]
     },
     {
@@ -2719,20 +2719,20 @@
     },
     {
       "name": "file-selector",
-      "version": "5.0.1",
+      "version": "5.0.3",
       "license": "MIT",
       "repository": {
         "type": "git",
         "url": "https://github.com/react-dropzone/file-selector.git"
       },
       "homepage": "https://github.com/react-dropzone/file-selector",
-      "npm": "https://www.npmjs.com/package/file-selector/v/5.0.1",
-      "resolved": "https://registry.npmjs.org/file-selector/-/file-selector-5.0.1.tgz",
-      "integrity": "sha512-v0g/PTeuQgvKCBrVRsfVudvwXlRHSWHEQkVgKawgCGHkEpKA1clp3Om5jvEVhz8G9W/mOYjJH9FhkH4C888PgQ==",
+      "npm": "https://www.npmjs.com/package/file-selector/v/5.0.3",
+      "resolved": "https://registry.npmjs.org/file-selector/-/file-selector-5.0.3.tgz",
+      "integrity": "sha512-d15nlW+KKq82TlItRvCHtJ8NXCX0nwz2SEUR1MOT8W50c5q2se551ZFdhITFrWohl/5wbRPfMMF9jq4Oj1xRGQ==",
       "developmentOnly": false,
       "directLibraryDependency": false,
       "licenseFiles": [
-        "licenses/file-selector-5.0.1-LICENSE.txt"
+        "licenses/file-selector-5.0.3-LICENSE.txt"
       ]
     },
     {
@@ -3603,20 +3603,20 @@
     },
     {
       "name": "react-dropzone",
-      "version": "20.1.4",
+      "version": "20.2.1",
       "license": "MIT",
       "repository": {
         "type": "git",
         "url": "https://github.com/react-dropzone/react-dropzone.git"
       },
       "homepage": "https://github.com/react-dropzone/react-dropzone",
-      "npm": "https://www.npmjs.com/package/react-dropzone/v/20.1.4",
-      "resolved": "https://registry.npmjs.org/react-dropzone/-/react-dropzone-20.1.4.tgz",
-      "integrity": "sha512-LyjT9iQySNkJGC6yL+XTlmfTRxHhPx0eSoTh+WlR0Ge+W35rLcRH/oH7w5bzijfPHeCFcLnO9G7i+hX+LINAAA==",
+      "npm": "https://www.npmjs.com/package/react-dropzone/v/20.2.1",
+      "resolved": "https://registry.npmjs.org/react-dropzone/-/react-dropzone-20.2.1.tgz",
+      "integrity": "sha512-8ldzI42a+iz6jlC5t0HoOO5ce65dU8ZGo8ZpesL2E57JByC8LBUieMrkGj97YYfgMaYKwkhpkfYxKOCKAekywA==",
       "developmentOnly": false,
       "directLibraryDependency": false,
       "licenseFiles": [
-        "licenses/react-dropzone-20.1.4-LICENSE.txt"
+        "licenses/react-dropzone-20.2.1-LICENSE.txt"
       ]
     },
     {
